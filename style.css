@@ -14,6 +14,12 @@ body {
     padding: 20px;
 }
 
+@media (max-width: 767px) {
+    .container {
+        width: 90%;
+    }
+}
+
 .task-controler {
     background-color: white;
     text-align: center;
@@ -100,4 +106,46 @@ body {
     -ms-transform: translateY(-50%);
     -o-transform: translateY(-50%);
     left: 0;
+}
+
+/* ============ MEDIA QUERIES ============ */
+
+@media (max-width: 767px) {
+    .task-controler {
+        padding: 10px 15px;
+    }
+
+    .task-controler .add-task {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .task-controler .add-task input {
+        padding: 10px 15px;
+        width: 100%;
+    }
+
+    .task-controler .add-task button {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .tasks {
+        margin: 20px 0;
+    }
+
+    .tasks .task {
+        margin: 15px 0;
+        padding: 15px 60px 15px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .task-controler h1 {
+        font-size: 22px;
+    }
+
+    .tasks .task {
+        font-size: 14px;
+    }
 }
